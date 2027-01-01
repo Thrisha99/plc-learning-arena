@@ -1,0 +1,6 @@
+.env
+.env.*
+node_modules/
+data/users.json
+data/users -backup.json
+server-backup.ts

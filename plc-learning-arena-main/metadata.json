@@ -1,0 +1,6 @@
+{
+  "name": "PLC Learning Arena",
+  "description": "AI-Powered PLC Training & Challenge Platform with Virtual Ladder Logic Simulator, Automatic Evaluation Engine, 50+ Challenges, AI Mentor, and Industrial Case Studies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
